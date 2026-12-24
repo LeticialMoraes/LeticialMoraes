@@ -34,3 +34,5 @@ Engenheira de Software formada pelo Inatel e desenvolvedora full stack. Trabalho
 **XAI Academic Performance** (TCC em trio): previsão de desempenho acadêmico com IA explicável. XGBoost, SHAP e Streamlit.
 
 **[Agenda Fácil](https://github.com/S204-Inatel-2025-2/AgendaFacil)** (em equipe): sistema de agendamento de serviços online. React, Spring e PostgreSQL.
+
+**[JAVAL](https://github.com/C14-INATEL/javal-frontend)** (em equipe, com foco no front-end): sistema de gestão de produção industrial. React, TypeScript e Spring Boot.
